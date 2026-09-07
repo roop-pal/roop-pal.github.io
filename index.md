@@ -5,7 +5,7 @@ description: Roop Pal is an engineer at Google; focused in machine learning, com
 keywords: Roop, Pal, machine learning, computer vision, deep learning, neural networks, google, columbia, robotics
 ---
 
-Site still under construction! Please go to <a href="{{ site.baseurl }}/about.html">about</a>.
+[Essays]({{ site.baseurl }}/essays/) · [About]({{ site.baseurl }}/about.html)
 
 <!-- <table class="wide">
 <tr>
@@ -34,4 +34,3 @@ Site still under construction! Please go to <a href="{{ site.baseurl }}/about.ht
   </td>
 </tr>
 </table> -->
-
