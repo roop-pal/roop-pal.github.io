@@ -1,8 +1,8 @@
 ---
 layout: frontpage
 title: Roop Pal
-description: Roop Pal is an engineer at Google; focused in machine learning, computer vision, and robotics.
-keywords: Roop, Pal, machine learning, computer vision, deep learning, neural networks, google, columbia, robotics
+description: Roop Pal is co-founder of Bild AI.
+keywords: Roop, Pal, Bild AI, machine learning, computer vision, google, waymo, columbia
 ---
 
 [Essays]({{ site.baseurl }}/essays/) · [About]({{ site.baseurl }}/about.html)
